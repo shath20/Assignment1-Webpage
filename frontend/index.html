@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Styling Techniques & Real-time Clock</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Styling Techniques Showcase</h1>
+    <p class="subtitle">Inline, Internal, External CSS, CSS Variables, Flexbox, Grid, Animations</p>
+  </header>
+
+  <section class="card">
+    <h2>1. Examples of different styling techniques</h2>
+    <div class="examples">
+
+      <div class="example inline-example">
+        <h3>Inline style</h3>
+        <p style="color: white; background: #ff6b6b; padding: 8px; border-radius:6px;">This text is styled inline.</p>
+      </div>
+
+      <div class="example internal-example">
+        <h3>Internal style (via &lt;style&gt; block)</h3>
+        <div class="internal-box">Internal-styled box</div>
+      </div>
+
+      <div class="example external-example">
+        <h3>External stylesheet</h3>
+        <div class="external-box">External-styled box</div>
+      </div>
+
+      <div class="example variables-example">
+        <h3>CSS Variables</h3>
+        <div class="var-box">Using CSS variables</div>
+      </div>
+
+      <div class="example layout-example">
+        <h3>Flexbox vs Grid</h3>
+        <div class="flex-row">
+          <div>Flex item 1</div>
+          <div>Flex item 2</div>
+          <div>Flex item 3</div>
+        </div>
+        <div class="grid-row">
+          <div>Grid 1</div>
+          <div>Grid 2</div>
+          <div>Grid 3</div>
+          <div>Grid 4</div>
+        </div>
+      </div>
+
+      <div class="example anim-example">
+        <h3>Animation</h3>
+        <div class="pulse">Pulsing</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card clock-card">
+    <h2>2. Real-time Clock (JavaScript)</h2>
+    <div id="clock" class="clock">--:--:--</div>
+    <p>Clock updates every second using <code>setInterval</code>.</p>
+  </section>
+
+  <section class="card compare-card">
+    <h2>3. Framework Comparison: React vs Angular</h2>
+    <table class="compare-table">
+      <thead><tr><th>Aspect</th><th>React</th><th>Angular</th></tr></thead>
+      <tbody>
+        <tr><td>Type</td><td>Library for UI (component-based)</td><td>Full-fledged framework</td></tr>
+        <tr><td>Architecture</td><td>Unopinionated — choose your own router/state/etc.</td><td>Opinionated MVC-like with DI, router, RxJS</td></tr>
+        <tr><td>Language</td><td>JavaScript/TypeScript (opt)</td><td>TypeScript-first</td></tr>
+        <tr><td>Learning curve</td><td>Smoother for small apps; grows with ecosystem</td><td>Steeper — many built-in concepts</td></tr>
+        <tr><td>Use cases</td><td>SPAs, dynamic UIs, component libraries</td><td>Enterprise SPAs, large teams, complex apps</td></tr>
+        <tr><td>Bundle size</td><td>Depends on libs chosen</td><td>Often larger due to framework features</td></tr>
+        <tr><td>State management</td><td>Redux / Context / Zustand etc.</td><td>NgRx, built-in services + RxJS</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer class="site-footer">
+    <p>Project prepared for assignment — contains frontend &amp; backend examples.</p>
+  </footer>
+
+  <script>
+  // Internal style example: create a rule via JS to demonstrate internal styling (keeps file self-contained)
+  const style = document.createElement('style');
+  style.textContent = `.internal-box{background:linear-gradient(135deg,#7f7fd5,#86a8e7);padding:10px;border-radius:6px;color:white;display:inline-block;margin-top:6px;}`;
+  document.head.appendChild(style);
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
